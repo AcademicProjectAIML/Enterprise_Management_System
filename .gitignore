@@ -1,0 +1,48 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.log
+*.sqlite3
+
+# === Virtual Environment ===
+venv/
+env/
+.venv/
+
+# === VSCode ===
+.vscode/
+*.code-workspace
+
+# === Environment Files ===
+*.env
+
+# === Jupyter Notebook Checkpoints ===
+.ipynb_checkpoints/
+
+# === System Files ===
+.DS_Store
+Thumbs.db
+
+# === Compiled / Distribution Files ===
+build/
+dist/
+*.egg-info/
+*.egg
+
+# === Temporary Files ===
+tempCodeRunnerFile.py
+*.tmp
+*.bak
+*.swp
+
+# === Database / Model Artifacts ===
+attendance.db
+train_status.json
+
+# === Other Ignored Files ===
+*.zip
+*.tar.gz
+*.rar
